@@ -8,6 +8,6 @@ public class Demo_4 {
 		for (int i = 0; i <= n; i++) {
 			sum += i;
 		}
-		System.out.println("Sum= " + sum);
+		System.out.println("Sum = " + sum);
 	}
 }
